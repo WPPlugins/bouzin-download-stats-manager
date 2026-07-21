@@ -1,0 +1,790 @@
+# French translation for Bouzin Download Stats Manager.
+# Copyright (C) 2026 Bouzin
+# This file is distributed under the same license as the Bouzin Download Stats Manager package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Bouzin Download Stats Manager 1.8.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bouzin-download-"
+"stats-manager/\n"
+"POT-Creation-Date: 2026-07-18 19:18+0200\n"
+"PO-Revision-Date: 2026-07-18 00:00+0000\n"
+"Last-Translator: Bouzin\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: bouzin-download-stats-manager\n"
+
+#. translators: 1: period label, 2: localized download count.
+#: bouzin-download-stats-manager.php:3663
+#: bouzin-download-stats-manager.php:3684
+#, php-format
+msgid "%1$s: %2$s download"
+msgid_plural "%1$s: %2$s downloads"
+msgstr[0] "%1$s : %2$s téléchargement"
+msgstr[1] "%1$s : %2$s téléchargements"
+
+#: bouzin-download-stats-manager.php:3327
+msgid "1 month"
+msgstr "1 mois"
+
+#: bouzin-download-stats-manager.php:3330
+msgid "1 year"
+msgstr "1 année"
+
+#: bouzin-download-stats-manager.php:707
+msgid "3 latest downloads"
+msgstr "3 derniers téléchargements"
+
+#: bouzin-download-stats-manager.php:3328
+msgid "3 months"
+msgstr "3 mois"
+
+#: bouzin-download-stats-manager.php:3329
+msgid "6 months"
+msgstr "6 mois"
+
+#: bouzin-download-stats-manager.php:2496
+msgid "A batch of events cannot be stored in the database."
+msgstr "Un lot d’événements ne peut pas être enregistré dans la base."
+
+#: bouzin-download-stats-manager.php:2473
+msgid "A file in the batch has no database identifier."
+msgstr "Un fichier du lot ne possède pas d’identifiant de base de données."
+
+#: bouzin-download-stats-manager.php:2121
+msgid "A migration is already in progress."
+msgstr "Une migration est déjà en cours."
+
+#: bouzin-download-stats-manager.php:2375
+msgid ""
+"A recent download could not be copied to the database. The CSV remains "
+"active to prevent data loss."
+msgstr ""
+"Un téléchargement récent n’a pas pu être copié dans la base. Le CSV reste "
+"actif afin d’éviter toute perte."
+
+#: bouzin-download-stats-manager.php:1088
+msgid "Acknowledgements"
+msgstr "Remerciements"
+
+#: bouzin-download-stats-manager.php:979 bouzin-download-stats-manager.php:1008
+msgid "Active"
+msgstr "Actif"
+
+#: bouzin-download-stats-manager.php:1004
+msgid "Advanced"
+msgstr "Avancé"
+
+#: bouzin-download-stats-manager.php:789 bouzin-download-stats-manager.php:1052
+msgid "All"
+msgstr "Toutes"
+
+#: bouzin-download-stats-manager.php:764
+msgid "All countries"
+msgstr "Tous les pays"
+
+#: bouzin-download-stats-manager.php:3326
+msgid "All dates"
+msgstr "Toutes les dates"
+
+#: bouzin-download-stats-manager.php:776
+msgid "All devices"
+msgstr "Tous les appareils"
+
+#: bouzin-download-stats-manager.php:2460
+msgid "An imported file path does not match its secure identifier."
+msgstr ""
+"Un chemin de fichier importé ne correspond pas à son identifiant sécurisé."
+
+#: bouzin-download-stats-manager.php:795
+msgid "Apply"
+msgstr "Appliquer"
+
+#: bouzin-download-stats-manager.php:1058
+msgid "Bot filtering"
+msgstr "Filtrage des bots"
+
+#: bouzin-download-stats-manager.php:424
+msgid "Bouzin Download Stats Manager"
+msgstr "Bouzin Download Stats Manager"
+
+#: bouzin-download-stats-manager.php:421
+msgid ""
+"Bouzin Download Stats Manager locally records the date and time of a "
+"download and the relative path of the downloaded file. The optional country "
+"and device settings may add only a two-letter country code and the Computer, "
+"Mobile or Unknown category. The plugin does not send data to any external "
+"service and does not store IP addresses or complete user-agent strings. "
+"Filtering and classification may temporarily examine request headers without "
+"storing them. The strict-mode token contains no personal data."
+msgstr ""
+"Bouzin Download Stats Manager enregistre localement la date et l’heure d’un "
+"téléchargement ainsi que le chemin relatif du fichier téléchargé. Les "
+"options facultatives de pays et d’appareil peuvent ajouter uniquement un "
+"code pays de deux lettres et la catégorie « Ordinateur », « Mobile » ou « "
+"Indéterminé ». Le plugin ne transmet aucune donnée à un service externe et "
+"n’enregistre ni adresse IP ni agent utilisateur complet. Le filtrage et la "
+"classification peuvent analyser temporairement des en-têtes de la requête "
+"sans les enregistrer. Le jeton du mode strict ne contient aucune donnée "
+"personnelle."
+
+#: bouzin-download-stats-manager.php:934
+msgid ""
+"CSV mode active. You can start a controlled database migration; the current "
+"file will not be moved or deleted."
+msgstr ""
+"Mode CSV actif. Vous pouvez lancer une migration contrôlée vers la base de "
+"données ; le fichier actuel ne sera ni déplacé ni supprimé."
+
+#: bouzin-download-stats-manager.php:1044
+msgid "Comma-separated list, for example: pdf, epub, mobi, zip."
+msgstr "Liste séparée par des virgules, par exemple : pdf, epub, mobi, zip."
+
+#: bouzin-download-stats-manager.php:3865
+msgid "Computer"
+msgstr "Ordinateur"
+
+#: bouzin-download-stats-manager.php:1013
+msgid "Configure custom folder"
+msgstr "Configurer le dossier personnalisé"
+
+#: bouzin-download-stats-manager.php:762 bouzin-download-stats-manager.php:4112
+#: bouzin-download-stats-manager.php:4185
+msgid "Country"
+msgstr "Pays"
+
+#: bouzin-download-stats-manager.php:1005
+msgid "Custom folder"
+msgstr "Dossier personnalisé"
+
+#: bouzin-download-stats-manager.php:3558
+msgid "Daily"
+msgstr "Par jour"
+
+#: bouzin-download-stats-manager.php:913
+msgid "Database storage active. Statistics and exports use indexed tables."
+msgstr ""
+"Stockage en base de données actif. Les statistiques et les exports utilisent "
+"les tables indexées."
+
+#: bouzin-download-stats-manager.php:4110
+#: bouzin-download-stats-manager.php:4183
+msgid "Date and time"
+msgstr "Date et heure"
+
+#: bouzin-download-stats-manager.php:1048
+msgid "Default rows per page"
+msgstr "Lignes par page par défaut"
+
+#: bouzin-download-stats-manager.php:774 bouzin-download-stats-manager.php:4113
+#: bouzin-download-stats-manager.php:4186
+msgid "Device"
+msgstr "Appareil"
+
+#: bouzin-download-stats-manager.php:674
+msgid "Different files in the current selection"
+msgstr "Fichiers différents dans la sélection actuelle"
+
+#: bouzin-download-stats-manager.php:3882
+msgid "Disabled — except technical preloads"
+msgstr "Désactivé — hors préchargements techniques"
+
+#: bouzin-download-stats-manager.php:942
+msgid "Download CSV statistics"
+msgstr "Télécharger les statistiques CSV"
+
+#: bouzin-download-stats-manager.php:251 bouzin-download-stats-manager.php:906
+msgid "Download Settings"
+msgstr "Réglages des téléchargements"
+
+#: bouzin-download-stats-manager.php:241 bouzin-download-stats-manager.php:657
+msgid "Download Statistics"
+msgstr "Statistiques des téléchargements"
+
+#: bouzin-download-stats-manager.php:1395
+msgid "Download denied"
+msgstr "Téléchargement refusé"
+
+#: bouzin-download-stats-manager.php:3634
+#: bouzin-download-stats-manager.php:3641
+msgid "Download evolution"
+msgstr "Évolution des téléchargements"
+
+#: bouzin-download-stats-manager.php:4311
+msgid "Download unavailable"
+msgstr "Téléchargement indisponible"
+
+#: bouzin-download-stats-manager.php:672
+msgid "Downloaded files"
+msgstr "Fichiers téléchargés"
+
+#: bouzin-download-stats-manager.php:242 bouzin-download-stats-manager.php:663
+#: bouzin-download-stats-manager.php:817
+msgid "Downloads"
+msgstr "Téléchargements"
+
+#. translators: %s: timeline grouping, for example Daily or Monthly.
+#: bouzin-download-stats-manager.php:3626
+#, php-format
+msgid "Downloads over time for the current selection. Grouping: %s."
+msgstr ""
+"Téléchargements au fil du temps pour la sélection actuelle. Regroupement : "
+"%s."
+
+#: bouzin-download-stats-manager.php:1071
+msgid "Enable instant search on the statistics page"
+msgstr "Activer la recherche instantanée sur la page des statistiques"
+
+#: bouzin-download-stats-manager.php:1065
+msgid ""
+"Enhanced mode is recommended. In strict mode, a temporary non-cached token "
+"is requested from the server after a trusted JavaScript click. Direct links "
+"and browsers without JavaScript still download the file, but are not "
+"counted. After enabling strict mode for the first time, purge the page or "
+"CDN cache once."
+msgstr ""
+"Renforcé est recommandé. En mode strict, un jeton temporaire non mis en "
+"cache est demandé au serveur après un clic JavaScript fiable. Les liens "
+"directs et les navigateurs sans JavaScript téléchargent toujours le fichier, "
+"mais ne sont pas comptés. Après la première activation du mode strict, "
+"purgez une fois le cache de pages ou du CDN."
+
+#: bouzin-download-stats-manager.php:3884
+msgid "Enhanced — recommended"
+msgstr "Renforcé — recommandé"
+
+#: bouzin-download-stats-manager.php:816 bouzin-download-stats-manager.php:4111
+#: bouzin-download-stats-manager.php:4184
+msgid "File"
+msgstr "Fichier"
+
+#: bouzin-download-stats-manager.php:1041
+msgid "File extensions to monitor"
+msgstr "Extensions à suivre"
+
+#: bouzin-download-stats-manager.php:970
+msgid "File location"
+msgstr "Emplacement des fichiers"
+
+#: bouzin-download-stats-manager.php:1036
+msgid "Folder ready."
+msgstr "Dossier prêt."
+
+#: bouzin-download-stats-manager.php:1026
+msgid "Folder to monitor"
+msgstr "Dossier à suivre"
+
+#: bouzin-download-stats-manager.php:919
+msgid "Historical CSV copy:"
+msgstr "Copie CSV historique :"
+
+#: bouzin-download-stats-manager.php:925
+msgid "Import complete: verification in progress…"
+msgstr "Import terminé : contrôle de concordance en cours…"
+
+#: bouzin-download-stats-manager.php:925
+msgid "Incremental CSV import in progress…"
+msgstr "Import progressif du CSV en cours…"
+
+#: bouzin-download-stats-manager.php:1011
+msgid ""
+"Keep using a folder relative to the WordPress installation root. If it does "
+"not exist, it will be created safely when the settings are saved."
+msgstr ""
+"Continuer à utiliser un dossier relatif à la racine de l’installation "
+"WordPress. S’il n’existe pas, il sera créé de manière sécurisée lors de "
+"l’enregistrement des réglages."
+
+#: bouzin-download-stats-manager.php:818
+msgid "Last download"
+msgstr "Dernier téléchargement"
+
+#: bouzin-download-stats-manager.php:819
+msgid "Link"
+msgstr "Lien"
+
+#: bouzin-download-stats-manager.php:1268
+msgid "Log error"
+msgstr "Erreur de journal"
+
+#: bouzin-download-stats-manager.php:996
+msgid ""
+"Media Library mode is unavailable because its uploads folder is outside the "
+"WordPress installation root or cannot be accessed."
+msgstr ""
+"Le mode Médiathèque est indisponible car son dossier de téléversements est "
+"situé hors de la racine de l’installation WordPress ou n’est pas accessible."
+
+#: bouzin-download-stats-manager.php:963
+msgid "Migrate to the database"
+msgstr "Migrer vers la base de données"
+
+#: bouzin-download-stats-manager.php:4367
+msgid ""
+"Migration started. The incremental import will resume automatically on this "
+"page."
+msgstr ""
+"Migration démarrée. L’import progressif va reprendre automatiquement sur "
+"cette page."
+
+#: bouzin-download-stats-manager.php:294
+msgid "Migration verified. The database is now active."
+msgstr "Migration vérifiée. La base de données est maintenant active."
+
+#: bouzin-download-stats-manager.php:3867
+msgid "Mobile"
+msgstr "Mobile"
+
+#: bouzin-download-stats-manager.php:3560
+msgid "Monthly"
+msgstr "Par mois"
+
+#: bouzin-download-stats-manager.php:726
+msgid "Most used devices"
+msgstr "Appareils les plus utilisés"
+
+#: bouzin-download-stats-manager.php:2213
+msgid "No active migration can be resumed."
+msgstr "Aucune migration active ne peut être reprise."
+
+#: bouzin-download-stats-manager.php:799
+msgid "No data matches the selected filters."
+msgstr "Aucune donnée ne correspond aux filtres sélectionnés."
+
+#: bouzin-download-stats-manager.php:1074
+msgid ""
+"No external API is called. If the server does not provide a reliable country "
+"code, the value remains unknown."
+msgstr ""
+"Aucune API externe n’est appelée. Si le serveur ne fournit aucun code pays "
+"fiable, la valeur reste indéterminée."
+
+#: bouzin-download-stats-manager.php:833
+msgid "Open"
+msgstr "Ouvrir"
+
+#: bouzin-download-stats-manager.php:993 bouzin-download-stats-manager.php:997
+msgid "Open Media Library"
+msgstr "Ouvrir la médiathèque"
+
+#: bouzin-download-stats-manager.php:1069
+msgid "Options"
+msgstr "Options"
+
+#: bouzin-download-stats-manager.php:1030
+msgid ""
+"Path relative to the WordPress installation root, without a leading slash. "
+"The “.” and “..” segments are rejected."
+msgstr ""
+"Chemin relatif à la racine de l’installation WordPress, sans barre oblique "
+"initiale. Les segments « . » et « .. » sont refusés."
+
+#: bouzin-download-stats-manager.php:752
+msgid "Period"
+msgstr "Période"
+
+#: bouzin-download-stats-manager.php:666
+msgid "Period:"
+msgstr "Période :"
+
+#: bouzin-download-stats-manager.php:949 bouzin-download-stats-manager.php:1212
+msgid "RESET ALL STATISTICS"
+msgstr "REINITIALISER TOUTES LES STATISTIQUES"
+
+#: bouzin-download-stats-manager.php:975
+msgid "Recommended"
+msgstr "Recommandé"
+
+#: bouzin-download-stats-manager.php:1077
+msgid "Remove options, tables and logs during uninstallation"
+msgstr ""
+"Supprimer les options, les tables et les journaux lors de la désinstallation"
+
+#: bouzin-download-stats-manager.php:1394
+msgid "Request method not allowed."
+msgstr "Méthode de requête non autorisée."
+
+#: bouzin-download-stats-manager.php:948
+msgid "Reset all statistics? This action cannot be undone."
+msgstr "Réinitialiser toutes les statistiques ? Cette action est irréversible."
+
+#: bouzin-download-stats-manager.php:956
+msgid "Reset statistics"
+msgstr "Réinitialiser les statistiques"
+
+#: bouzin-download-stats-manager.php:785
+msgid "Rows per page"
+msgstr "Lignes par page"
+
+#: bouzin-download-stats-manager.php:1083
+msgid "Save settings"
+msgstr "Enregistrer les réglages"
+
+#: bouzin-download-stats-manager.php:747
+msgid "Search"
+msgstr "Rechercher"
+
+#: bouzin-download-stats-manager.php:252
+msgid "Settings"
+msgstr "Réglages"
+
+#: bouzin-download-stats-manager.php:4363
+msgid "Settings saved."
+msgstr "Réglages enregistrés."
+
+#. translators: 1: displayed file count, 2: total file count.
+#: bouzin-download-stats-manager.php:805
+#, php-format
+msgid "Showing %1$s file(s) out of %2$s."
+msgstr "Affichage de %1$s fichier(s) sur %2$s."
+
+#: bouzin-download-stats-manager.php:976
+msgid "Simple mode — WordPress Media Library"
+msgstr "Mode simple — Médiathèque WordPress"
+
+#: bouzin-download-stats-manager.php:3883
+msgid "Standard — known bot signatures"
+msgstr "Standard — signatures de bots connues"
+
+#: bouzin-download-stats-manager.php:963
+msgid ""
+"Start the controlled database migration? The CSV will be kept as a safety "
+"copy."
+msgstr ""
+"Lancer la migration contrôlée vers la base de données ? Le CSV sera conservé "
+"comme copie de sécurité."
+
+#: bouzin-download-stats-manager.php:4365
+msgid "Statistics reset."
+msgstr "Statistiques réinitialisées."
+
+#: bouzin-download-stats-manager.php:911
+msgid "Statistics storage"
+msgstr "Stockage des statistiques"
+
+#: bouzin-download-stats-manager.php:1075
+msgid "Store only the device category: Computer, Mobile or Unknown"
+msgstr ""
+"Enregistrer uniquement la catégorie d’appareil : Ordinateur, Mobile ou "
+"Indéterminé"
+
+#: bouzin-download-stats-manager.php:1073
+msgid "Store the country code provided locally by the server or CDN"
+msgstr "Enregistrer le code pays fourni localement par le serveur ou le CDN"
+
+#: bouzin-download-stats-manager.php:370
+msgid "Strict mode is not active."
+msgstr "Le mode strict n’est pas actif."
+
+#: bouzin-download-stats-manager.php:3885
+msgid "Strict — verified JavaScript click"
+msgstr "Strict — clic JavaScript validé"
+
+#: bouzin-download-stats-manager.php:2351
+msgid "The CSV and database verification failed."
+msgstr ""
+"Le contrôle de concordance entre le CSV et la base de données a échoué."
+
+#: bouzin-download-stats-manager.php:2368
+msgid "The CSV cannot be locked for the final cutover."
+msgstr "Le CSV ne peut pas être verrouillé pour le basculement final."
+
+#: bouzin-download-stats-manager.php:2243
+msgid "The CSV resume position is invalid."
+msgstr "La position de reprise du CSV est invalide."
+
+#: bouzin-download-stats-manager.php:3148
+#: bouzin-download-stats-manager.php:3154
+#: bouzin-download-stats-manager.php:3159
+#: bouzin-download-stats-manager.php:3165
+#: bouzin-download-stats-manager.php:3175
+#: bouzin-download-stats-manager.php:3188
+msgid ""
+"The WordPress Media Library uploads folder cannot be used by this plugin."
+msgstr ""
+"Le dossier de téléversements de la Médiathèque WordPress ne peut pas être "
+"utilisé par ce plugin."
+
+#: bouzin-download-stats-manager.php:4371
+msgid ""
+"The WordPress Media Library uploads folder is unavailable or outside the "
+"WordPress installation root; no setting was changed."
+msgstr ""
+"Le dossier de téléversements de la Médiathèque WordPress est indisponible ou "
+"situé hors de la racine de l’installation WordPress ; aucun réglage n’a été "
+"modifié."
+
+#: bouzin-download-stats-manager.php:2821
+#: bouzin-download-stats-manager.php:2946
+#: bouzin-download-stats-manager.php:3001
+msgid "The WordPress uploads directory is unavailable."
+msgstr "Le dossier des téléversements WordPress est indisponible."
+
+#: bouzin-download-stats-manager.php:2443
+msgid "The batch files cannot be prepared in the database."
+msgstr "Les fichiers du lot ne peuvent pas être préparés dans la base."
+
+#: bouzin-download-stats-manager.php:1076
+msgid ""
+"The complete user-agent string is examined temporarily when needed, but it "
+"is never stored."
+msgstr ""
+"L’agent utilisateur complet est analysé temporairement si nécessaire, mais "
+"il n’est jamais enregistré."
+
+#: bouzin-download-stats-manager.php:4368
+msgid "The database is already active."
+msgstr "La base de données est déjà active."
+
+#: bouzin-download-stats-manager.php:2183
+msgid "The download events cannot be reset."
+msgstr "Les événements de téléchargement ne peuvent pas être réinitialisés."
+
+#: bouzin-download-stats-manager.php:386
+msgid "The download path is invalid."
+msgstr "Le chemin du téléchargement est invalide."
+
+#: bouzin-download-stats-manager.php:4372
+msgid ""
+"The file extension list is invalid. Use comma-separated alphanumeric "
+"extensions."
+msgstr ""
+"La liste des extensions est invalide. Utilisez des extensions "
+"alphanumériques séparées par des virgules."
+
+#: bouzin-download-stats-manager.php:2455
+msgid "The file identifiers cannot be read back."
+msgstr "Les identifiants de fichiers ne peuvent pas être relus."
+
+#: bouzin-download-stats-manager.php:4369
+msgid ""
+"The folder path is invalid. Use only a relative path without “.” or “..”."
+msgstr ""
+"Le chemin du dossier est invalide. Utilisez uniquement un chemin relatif "
+"sans « . » ni « .. »."
+
+#: bouzin-download-stats-manager.php:2356
+msgid "The historical CSV cannot be found at cutover time."
+msgstr "Le CSV historique est introuvable au moment du basculement."
+
+#: bouzin-download-stats-manager.php:2131
+#: bouzin-download-stats-manager.php:2226
+msgid "The historical CSV cannot be found or read."
+msgstr "Le CSV historique est introuvable ou illisible."
+
+#: bouzin-download-stats-manager.php:2141
+msgid "The historical CSV cannot be locked to start the migration."
+msgstr ""
+"Le CSV historique ne peut pas être verrouillé pour démarrer la migration."
+
+#: bouzin-download-stats-manager.php:2236
+msgid "The historical CSV cannot be read during migration."
+msgstr "Le CSV historique ne peut pas être lu pendant la migration."
+
+#: bouzin-download-stats-manager.php:916
+msgid ""
+"The historical CSV is kept in the WordPress uploads directory. After a "
+"verified migration, new events and statistics use indexed WordPress tables, "
+"while the export button continues to produce a real CSV file."
+msgstr ""
+"Le CSV historique est conservé dans le dossier des téléversements de "
+"WordPress. Après une migration vérifiée, les nouveaux événements et les "
+"statistiques utilisent des tables WordPress indexées, tandis que le bouton "
+"d’export continue de produire un véritable fichier CSV."
+
+#: bouzin-download-stats-manager.php:2870
+msgid "The historical log cannot be activated at its new location."
+msgstr ""
+"Le journal historique ne peut pas être activé à son nouvel emplacement."
+
+#: bouzin-download-stats-manager.php:2857
+msgid "The historical log cannot be copied to its new location."
+msgstr ""
+"Le journal historique ne peut pas être copié vers son nouvel emplacement."
+
+#: bouzin-download-stats-manager.php:2835
+msgid "The historical log cannot be read."
+msgstr "Le journal historique ne peut pas être lu."
+
+#: bouzin-download-stats-manager.php:2864
+msgid "The historical log copy is incomplete."
+msgstr "La copie du journal historique est incomplète."
+
+#: bouzin-download-stats-manager.php:2325
+msgid "The imported rows cannot be read back for verification."
+msgstr "Les lignes importées ne peuvent pas être relues pour vérification."
+
+#: bouzin-download-stats-manager.php:1267
+msgid "The log cannot be found or read."
+msgstr "Le journal est introuvable ou illisible."
+
+#: bouzin-download-stats-manager.php:4373
+msgid "The log cannot be modified. Check the uploads directory permissions."
+msgstr ""
+"Le journal ne peut pas être modifié. Vérifiez les permissions du dossier des "
+"téléversements."
+
+#: bouzin-download-stats-manager.php:2850
+#: bouzin-download-stats-manager.php:2956
+msgid "The log directory cannot be created."
+msgstr "Le dossier du journal ne peut pas être créé."
+
+#: bouzin-download-stats-manager.php:2979
+msgid "The log file cannot be created."
+msgstr "Le fichier du journal ne peut pas être créé."
+
+#: bouzin-download-stats-manager.php:932
+msgid ""
+"The migration attempt was not verified. The database was not activated and "
+"the CSV remains the active source."
+msgstr ""
+"La tentative de migration n’a pas été validée. Aucune activation de la base "
+"n’a eu lieu et le CSV reste la source active."
+
+#: bouzin-download-stats-manager.php:293
+msgid ""
+"The migration was interrupted. The CSV remains active and intact. You can "
+"restart the migration from this page."
+msgstr ""
+"La migration a été interrompue. Le CSV reste actif et intact. Vous pouvez "
+"relancer la migration depuis cette page."
+
+#: bouzin-download-stats-manager.php:3102
+#: bouzin-download-stats-manager.php:3111
+#: bouzin-download-stats-manager.php:3118
+#: bouzin-download-stats-manager.php:3124
+#: bouzin-download-stats-manager.php:3128
+#: bouzin-download-stats-manager.php:3133
+msgid ""
+"The monitored folder cannot be created safely. Check the path and server "
+"permissions."
+msgstr ""
+"Le dossier à suivre ne peut pas être créé de manière sécurisée. Vérifiez le "
+"chemin et les permissions du serveur."
+
+#: bouzin-download-stats-manager.php:4370
+msgid ""
+"The monitored folder could not be created safely. Check the path and server "
+"permissions; no setting was changed."
+msgstr ""
+"Le dossier à suivre n’a pas pu être créé de manière sécurisée. Vérifiez le "
+"chemin et les permissions du serveur ; aucun réglage n’a été modifié."
+
+#: bouzin-download-stats-manager.php:951 bouzin-download-stats-manager.php:4366
+msgid "The phrase is incorrect. Statistics were not reset."
+msgstr ""
+"La phrase est incorrecte. Les statistiques n’ont pas été réinitialisées."
+
+#: bouzin-download-stats-manager.php:4374
+msgid ""
+"The plugin database cannot be prepared or modified. The existing CSV storage "
+"remains active."
+msgstr ""
+"La base de données du plugin ne peut pas être préparée ou modifiée. Le "
+"stockage CSV existant reste actif."
+
+#: bouzin-download-stats-manager.php:4310
+msgid "The requested file cannot be found or is not allowed."
+msgstr "Le fichier demandé est introuvable ou non autorisé."
+
+#: bouzin-download-stats-manager.php:395
+msgid "The requested file type is not allowed."
+msgstr "Le type de fichier demandé n’est pas autorisé."
+
+#: bouzin-download-stats-manager.php:2189
+msgid "The statistics files cannot be reset."
+msgstr "Les fichiers statistiques ne peuvent pas être réinitialisés."
+
+#: bouzin-download-stats-manager.php:2176
+msgid "The statistics tables are unavailable."
+msgstr "Les tables de statistiques sont indisponibles."
+
+#: bouzin-download-stats-manager.php:1955
+msgid "The statistics tables cannot be created."
+msgstr "Les tables de statistiques ne peuvent pas être créées."
+
+#: bouzin-download-stats-manager.php:1034
+msgid ""
+"This folder does not exist yet. WordPress will try to create it when you "
+"save the settings."
+msgstr ""
+"Ce dossier n’existe pas encore. WordPress tentera de le créer lors de "
+"l’enregistrement des réglages."
+
+#: bouzin-download-stats-manager.php:950
+msgid "To confirm, type exactly “RESET ALL STATISTICS”."
+msgstr ""
+"Pour confirmer, saisissez exactement « REINITIALISER TOUTES LES STATISTIQUES "
+"»."
+
+#: bouzin-download-stats-manager.php:679
+msgid "Top 3 countries"
+msgstr "3 pays avec le plus de téléchargements"
+
+#: bouzin-download-stats-manager.php:693
+msgid "Top 3 downloaded files"
+msgstr "3 fichiers les plus téléchargés"
+
+#: bouzin-download-stats-manager.php:990
+msgid "Use WordPress Media Library"
+msgstr "Utiliser la médiathèque WordPress"
+
+#: bouzin-download-stats-manager.php:982
+msgid ""
+"Use the native Media Library to upload and manage files. The plugin monitors "
+"the uploads folder and its year/month subfolders; no file is moved."
+msgstr ""
+"Utilisez la Médiathèque native pour téléverser et gérer les fichiers. Le "
+"plugin suit le dossier des téléversements et ses sous-dossiers année/mois ; "
+"aucun fichier n’est déplacé."
+
+#: bouzin-download-stats-manager.php:295
+msgid "Verification in progress…"
+msgstr "Contrôle de concordance en cours…"
+
+#. translators: %s: first day of the displayed week.
+#: bouzin-download-stats-manager.php:3540
+#, php-format
+msgid "Week of %s"
+msgstr "Semaine du %s"
+
+#: bouzin-download-stats-manager.php:3559
+msgid "Weekly"
+msgstr "Par semaine"
+
+#: bouzin-download-stats-manager.php:4364
+msgid "WordPress Media Library mode enabled. Existing files were not moved."
+msgstr ""
+"Mode Médiathèque WordPress activé. Aucun fichier existant n’a été déplacé."
+
+#. translators: %d: four-digit year.
+#: bouzin-download-stats-manager.php:3337
+#, php-format
+msgid "Year %d"
+msgstr "Année %d"
+
+#: bouzin-download-stats-manager.php:3561
+msgid "Yearly"
+msgstr "Par année"
+
+#: bouzin-download-stats-manager.php:436 bouzin-download-stats-manager.php:883
+msgid "You are not allowed to access this page."
+msgstr "Vous n’avez pas l’autorisation d’accéder à cette page."
+
+#: bouzin-download-stats-manager.php:1107
+#: bouzin-download-stats-manager.php:1204
+#: bouzin-download-stats-manager.php:1314
+#: bouzin-download-stats-manager.php:4324
+msgid "You are not allowed to perform this action."
+msgstr "Vous n’avez pas l’autorisation d’effectuer cette action."
+
+#: bouzin-download-stats-manager.php:929
+msgid ""
+"You can leave this page: the CSV remains the active source until "
+"verification is complete. Return here to resume automatically."
+msgstr ""
+"Vous pouvez quitter cette page : le CSV reste la source active tant que la "
+"vérification n’est pas terminée. Revenez ici pour reprendre automatiquement."
