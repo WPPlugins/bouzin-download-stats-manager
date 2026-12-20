@@ -2,9 +2,9 @@
 Contributors: bouzin
 Tags: downloads, statistics, files, logging, analytics
 Requires at least: 6.2
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.7
+Stable tag: 1.8.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -130,6 +130,11 @@ Data is kept by default. Enable “Delete options, tables, and journals during u
 The plugin itself works on Nginx. Apache `.htaccess` and IIS `web.config` protection files do not control Nginx, so administrators with sensitive legacy logs should also deny direct access to the journal directory in their Nginx configuration. Version 1.6.0 no longer stores IP addresses or user-agent strings.
 
 == Changelog ==
+
+= 1.8.8 =
+
+* The Last download column of the statistics table is now sortable, like File and Downloads (most recent first on the first click).
+* Confirmed compatibility with WordPress 7.2.
 
 = 1.8.7 =
 

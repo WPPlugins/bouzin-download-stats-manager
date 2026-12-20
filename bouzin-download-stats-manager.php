@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Bouzin Download Stats Manager
  * Description: Tracks downloads from a chosen folder and displays secure, sortable statistics in the WordPress administration.
- * Version: 1.8.7
+ * Version: 1.8.8
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Author: Bouzin
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'FDSB_VERSION' ) ) {
-	define( 'FDSB_VERSION', '1.8.7' );
+	define( 'FDSB_VERSION', '1.8.8' );
 }
 
 /**
@@ -469,7 +469,7 @@ final class FDSB_Download_Stats_Manager {
 			? sanitize_key( wp_unslash( $_GET['fdsb_order'] ) )
 			: 'desc';
 
-		if ( ! in_array( $order_by, array( 'file', 'count' ), true ) ) {
+		if ( ! in_array( $order_by, array( 'file', 'count', 'last' ), true ) ) {
 			$order_by = 'count';
 		}
 
@@ -510,6 +510,7 @@ final class FDSB_Download_Stats_Manager {
 				'file'          => $file,
 				'name'          => wp_basename( $file ),
 				'count'         => (int) $statistics['count'],
+				'last_ts'       => null === $statistics['last_download'] ? 0 : (int) $statistics['last_download'],
 				'last_download' => null === $statistics['last_download']
 					? ''
 					: wp_date( $datetime_format, $statistics['last_download'], $timezone ),
@@ -578,9 +579,16 @@ final class FDSB_Download_Stats_Manager {
 		usort(
 			$entries,
 			static function ( $left, $right ) use ( $order_by, $order ) {
-				$result = 'file' === $order_by
-					? strcasecmp( $left['name'], $right['name'] )
-					: $left['count'] <=> $right['count'];
+				if ( 'file' === $order_by ) {
+					$result = strcasecmp( $left['name'], $right['name'] );
+				} elseif ( 'last' === $order_by ) {
+					$result = $left['last_ts'] <=> $right['last_ts'];
+					if ( 0 === $result ) {
+						$result = $left['count'] <=> $right['count'];
+					}
+				} else {
+					$result = $left['count'] <=> $right['count'];
+				}
 
 				return 'asc' === $order ? $result : -$result;
 			}
@@ -621,6 +629,7 @@ final class FDSB_Download_Stats_Manager {
 
 		$next_order_file  = ( 'file' === $order_by && 'asc' === $order ) ? 'desc' : 'asc';
 		$next_order_count = ( 'count' === $order_by && 'asc' === $order ) ? 'desc' : 'asc';
+		$next_order_last  = ( 'last' === $order_by && 'desc' === $order ) ? 'asc' : 'desc';
 
 		$file_header_url = add_query_arg(
 			array(
@@ -648,6 +657,20 @@ final class FDSB_Download_Stats_Manager {
 			$base_url
 		);
 
+		$last_header_url = add_query_arg(
+			array(
+				'fdsb_order_by' => 'last',
+				'fdsb_order'    => $next_order_last,
+				'fdsb_per_page' => $raw_per_page,
+				'fdsb_period'   => $period,
+				'fdsb_search'   => $search,
+				'fdsb_country'  => $country,
+				'fdsb_device'   => $device,
+			),
+			$base_url
+		);
+
+		$last_arrow  = 'last' === $order_by ? ( 'asc' === $order ? ' ▲' : ' ▼' ) : '';
 		$file_arrow  = 'file' === $order_by ? ( 'asc' === $order ? ' ▲' : ' ▼' ) : '';
 		$count_arrow = 'count' === $order_by ? ( 'asc' === $order ? ' ▲' : ' ▼' ) : '';
 		$instant     = '1' === (string) get_option( $this->option_instant, $this->default_instant );
@@ -814,7 +837,7 @@ final class FDSB_Download_Stats_Manager {
 						<tr>
 							<th scope="col"><a href="<?php echo esc_url( $file_header_url ); ?>"><?php echo esc_html__( 'File', 'bouzin-download-stats-manager' ) . esc_html( $file_arrow ); ?></a></th>
 							<th scope="col"><a href="<?php echo esc_url( $count_header_url ); ?>"><?php echo esc_html__( 'Downloads', 'bouzin-download-stats-manager' ) . esc_html( $count_arrow ); ?></a></th>
-							<th scope="col"><?php echo esc_html__( 'Last download', 'bouzin-download-stats-manager' ); ?></th>
+							<th scope="col"><a href="<?php echo esc_url( $last_header_url ); ?>"><?php echo esc_html__( 'Last download', 'bouzin-download-stats-manager' ) . esc_html( $last_arrow ); ?></a></th>
 							<th scope="col"><?php echo esc_html__( 'Link', 'bouzin-download-stats-manager' ); ?></th>
 						</tr>
 					</thead>
